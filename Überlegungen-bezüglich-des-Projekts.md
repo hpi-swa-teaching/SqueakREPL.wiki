@@ -1,4 +1,4 @@
 # Ansätze und Erkenntnisse
-* Hintergründe verfolgen (was ist damit gemeint?)
-* Implementierungen sichten (Coral)
+* Hintergründe verfolgen (Funktionsweise einer "Read–Eval–Print Loop (REPL)", Zugriff auf den Zustand von Objekten, die Autovervollständigung von Quelltexten und die Mechanismen zur Klassendefinition innerhalb von Squeak)
+* Implementierungen sichten (http://rmod.lille.inria.fr/coral, Coral)
 * Referenzen einsehen (Swt15_00c_ProjectTopics.pptx.pdf, Seite 19)
