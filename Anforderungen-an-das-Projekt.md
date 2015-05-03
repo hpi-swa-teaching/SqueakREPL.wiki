@@ -17,11 +17,11 @@
 
 # Veränderungen
 * Die gemeinsamen Zusammenkünfte wurden ineffizient genutzt
-** Klare Agenda, strikte Pünktlichkeit, vollständige Planung
-** Unterteilung in Gruppendiskussion und Fragerunde
+    * Klare Agenda, strikte Pünktlichkeit, vollständige Planung
+    * Unterteilung in Gruppendiskussion und Fragerunde
 * Einhaltung von Terminen ist regelmäßig fehlgeschlagen
-** Höhere Selbstdisziplin
-** Begründung für die Zuweisung von Aufgaben
+    ** Höhere Selbstdisziplin
+    ** Begründung für die Zuweisung von Aufgaben
 * Fehlende Wertschätzung und Innformalität
-** Ehrliches Lob
-** "Coding Sessions"
+    ** Ehrliches Lob
+    ** "Coding Sessions"
