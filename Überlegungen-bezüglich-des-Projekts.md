@@ -2,3 +2,22 @@
 * Hintergründe verfolgen (Funktionsweise einer "Read–Eval–Print Loop (REPL)", Zugriff auf den Zustand von Objekten, die Autovervollständigung von Quelltexten und die Mechanismen zur Klassendefinition innerhalb von Squeak)
 * Implementierungen sichten (http://rmod.lille.inria.fr/coral, Coral)
 * Referenzen einsehen (Swt15_00c_ProjectTopics.pptx.pdf, Seite 19)
+
+## Tobias
+Arbeitsweise einer "Read–Eval–Print Loop (REPL)"
+* http://en.wikipedia.org/wiki/Read–eval–print_loop
+
+Argumente für Squeak auf der Kommandozeile
+* http://www.squeakvm.org/unix/doc/squeak.html
+
+Coral bietet im Grunde eine Möglichkeit zur interaktiven Auswertung von kleinen Skripten sowie eine Erweiterung zur textuellen Definition von Klassen und Methoden; der Quelltext des Pakets ist nach eingehender Sichtung nicht sonderlich groß und sorgfältig geschrieben, sodass er meines Erachtens eine gute Ausgangsbasis für unsere Entwicklung darstellt; die von Seiten unseres Kunden gewünschte Möglichkeit zur Erhaltung des Zustands über mehrere Eingaben hinweg ist offensichtlich nicht gegeben; zudem ist keine Autovervollständigung der Quelltexte integriert
+* http://rmod.lille.inria.fr/coral/index.html
+
+Objective-Smalltalk bietet eine Erweiterung der Syntax von Smalltalk, die über unsere Aufgabe hinausgeht; eine Implementierung für eine einfache Ergänzung derselbigen bezüglich der Definition von Klassen und Methoden bietet Coral ebenfalls; interessant ist hingegen die funktionstüchtige Implementierung einer "Read–Eval–Print Loop (REPL)", die für uns von zentraler Bedeutung ist
+* http://objective.st
+
+CommandLineToolSet scheint nicht viel mehr als eine hübsche Fehlerausgabe für die Kommandozeile zu sein
+* https://github.com/squeak-smalltalk/squeak-ci/blob/master/CommandLineToolSet.st
+
+Auf der nachstehenden Seite finden sich zahlreiche Kommentare über diverse Pakete bezüglich einer "Read–Eval–Print Loop (REPL)" für Squeak
+* http://stackoverflow.com/questions/3067563/using-squeak-from-a-shell
