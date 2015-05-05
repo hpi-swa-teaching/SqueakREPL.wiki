@@ -34,6 +34,9 @@ Installation geht mit
 `(Installer ss project: 'CommandShell') install: 'CommandShell-dtl.75'`
 
 Falls ihr OSProcess noch nicht habt, das installiert ihr mit
+
 `Gofer new squeaksource:'OSProcess'; package:'OSProcess';load.`
+
+Das Paket brauchen wir alle sowieso wenn das anständig laufen soll am Ende.
 
 ![](http://puu.sh/hCbAj/3cee029d90.png)
