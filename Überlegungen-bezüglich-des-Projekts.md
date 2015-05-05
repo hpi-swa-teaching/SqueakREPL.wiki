@@ -41,7 +41,7 @@ Das Paket brauchen wir alle sowieso wenn das anständig laufen soll am Ende.
 
 ![](http://puu.sh/hCbAj/3cee029d90.png)
 
-Falls ihr das extern zum starten bekommen wollt einfach ein Script repl.st mit 
+Falls ihr das extern zum starten bekommen wollt einfach ein Script _repl.st_ mit 
 
 `ExternalCommandShell start`
 
