@@ -21,3 +21,10 @@ CommandLineToolSet scheint nicht viel mehr als eine hübsche Fehlerausgabe für 
 
 Auf der nachstehenden Seite finden sich zahlreiche Kommentare über diverse Pakete bezüglich einer "Read–Eval–Print Loop (REPL)" für Squeak
 * http://stackoverflow.com/questions/3067563/using-squeak-from-a-shell
+
+
+## Lennard
+
+Ich habe es hinbekommen das Paket "CommandShell" bei mir zum laufen zu bekommen, jedoch bisher nur innerhalb von Squeak. Es geht das Tool zu starten im Terminal, aber er hat Probleme beim Verstehen von der Eingabetaste.
+
+![](http://puu.sh/hCbAj/3cee029d90.png)
