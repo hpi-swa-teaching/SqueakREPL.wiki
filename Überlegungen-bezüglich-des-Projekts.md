@@ -29,6 +29,7 @@ Ich habe es hinbekommen das Paket "CommandShell" bei mir zum laufen zu bekommen,
 
 [Squeak Wiki Seite von CommandShell](http://wiki.squeak.org/squeak/1914)
 
-Installation geht über `(Installer ss project: 'CommandShell') install: 'CommandShell-dtl.75'`
+Installation geht per
+`(Installer ss project: 'CommandShell') install: 'CommandShell-dtl.75'`
 
 ![](http://puu.sh/hCbAj/3cee029d90.png)
