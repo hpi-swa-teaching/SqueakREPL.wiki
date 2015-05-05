@@ -40,3 +40,11 @@ Falls ihr OSProcess noch nicht habt, das installiert ihr mit
 Das Paket brauchen wir alle sowieso wenn das anständig laufen soll am Ende.
 
 ![](http://puu.sh/hCbAj/3cee029d90.png)
+
+Falls ihr das extern zum starten bekommen wollt einfach ein Script repl.st mit 
+
+`ExternalCommandShell start`
+
+irgendwo abspeichern und dann im Squeakordner in die Konsole eingeben:
+
+`./Squeak -headless /path/to/SWT2015.image /path/to/repl.st`
