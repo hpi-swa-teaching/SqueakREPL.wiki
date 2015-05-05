@@ -25,6 +25,6 @@ Auf der nachstehenden Seite finden sich zahlreiche Kommentare über diverse Pake
 
 ## Lennard
 
-Ich habe es hinbekommen das Paket "CommandShell" bei mir zum laufen zu bekommen, jedoch bisher nur innerhalb von Squeak. Es geht das Tool zu starten im Terminal, aber er hat Probleme beim Verstehen von der Eingabetaste.
+Ich habe es hinbekommen das Paket "CommandShell" bei mir zum laufen zu bekommen, jedoch bisher nur innerhalb von Squeak. Es geht das Tool zu starten im Terminal, aber er hat Probleme beim Verstehen von der Eingabetaste. Daher ist es dort also bisher nutzlos, aber wir könnten das fixen und dann auf Commandshell aufbauen, das scheint schon sehr gut zu funktionieren.
 
 ![](http://puu.sh/hCbAj/3cee029d90.png)
