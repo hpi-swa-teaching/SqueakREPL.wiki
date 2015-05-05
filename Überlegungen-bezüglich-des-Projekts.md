@@ -29,7 +29,11 @@ Ich habe es hinbekommen das Paket "CommandShell" bei mir zum laufen zu bekommen,
 
 [Squeak Wiki Seite von CommandShell](http://wiki.squeak.org/squeak/1914)
 
-Installation geht per
+Installation geht mit
+
 `(Installer ss project: 'CommandShell') install: 'CommandShell-dtl.75'`
+
+Falls ihr OSProcess noch nicht habt, das installiert ihr mit
+`Gofer new squeaksource:'OSProcess'; package:'OSProcess';load.`
 
 ![](http://puu.sh/hCbAj/3cee029d90.png)
