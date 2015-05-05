@@ -48,3 +48,7 @@ Falls ihr das extern zum starten bekommen wollt einfach ein Script _repl.st_ mit
 irgendwo abspeichern und dann im Squeakordner in die Konsole eingeben:
 
 `./Squeak -headless /path/to/SWT2015.image /path/to/repl.st`
+
+Das sieht dann so aus:
+
+![](http://puu.sh/hCbY5/bb46a9fcff.png)
