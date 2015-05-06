@@ -4,6 +4,10 @@
 * Referenzen einsehen (Swt15_00c_ProjectTopics.pptx.pdf, Seite 19)
 
 
+## Aufbau
+
+![](http://i.imgur.com/yIPgFyn.jpg)
+
 ## Lennard
 
 Ich habe es hinbekommen das Paket "CommandShell" bei mir zum laufen zu bekommen, jedoch bisher nur innerhalb von Squeak. Es geht das Tool zu starten im Terminal, aber er hat Probleme beim Verstehen von der Eingabetaste. Daher ist es dort also bisher nutzlos, aber wir könnten das fixen und dann auf Commandshell aufbauen, das scheint schon sehr gut zu funktionieren.
