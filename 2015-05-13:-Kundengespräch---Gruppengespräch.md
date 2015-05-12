@@ -12,7 +12,6 @@
 ## Gruppengespräch
 
 ### Formeller Abschnitt
-
 * Optimierung der bisherigen Architektur der REPL-Anwendung
 * Aufstellung der hinzuzufügenden Funktionen für die nächste Veröffentlichung
 * Zuteilung der Arbeitspakete für die einzelnen Funktionen
@@ -20,5 +19,4 @@
 * Zuteilung der Aufgaben, welche die Zusammenstellung der Anforderungen von Seiten des Kunden betreffen
 
 ### Informeller Abschnitt
-
 * Klärung technischer Fragestellungen
