@@ -6,7 +6,7 @@
 
 ## Kundengespräch
 * Vorstellung der ersten lauffähigen Version der REPL-Anwendung
-** Alle Funktionen, die vorgestellt wurden, liefen
+   * Alle Funktionen, die vorgestellt wurden, liefen
 * Erfassung der positiven wie auch negativen Kritik des Kunden
 ** Kunde war völlig zufrieden
 * Priorisierung der Wünsche des Kunden für die nächste Veröffentlichung
