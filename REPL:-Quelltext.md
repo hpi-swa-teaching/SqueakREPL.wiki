@@ -3,6 +3,6 @@ Um einen unkomplizierten, nachvollziehbaren wie auch anschaulichen Quelltext der
 # Werkzeuge
 ```
 (Smalltalk allClasses
-	select: [ :eachClass | #(#BaselineOfREPL #'REPL-Core' #'REPL-Tests') includes: eachClass category ])
+	select: [ :eachClass | #(#'BaselineOfREPL' #'REPL-Core' #'REPL-Tests') includes: eachClass category ])
 	do: [ :eachClass | eachClass reformatAll ]
 ```
