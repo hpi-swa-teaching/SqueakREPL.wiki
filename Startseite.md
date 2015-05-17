@@ -1,0 +1,1 @@
+Herzlich willkommen auf den Seiten des Wikis bezüglich der Entwicklung einer **Read–Eval–Print-Loop (REPL)**.
