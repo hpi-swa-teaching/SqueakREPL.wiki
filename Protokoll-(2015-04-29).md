@@ -35,4 +35,4 @@
         * @hp0, @Birne94, @bahnfahren, @tobiasmaltenberger und @busfahren: Sichtung der Referenzen dieser Folien [Swt15_00c_ProjectTopics.pptx.pdf](https://www.hpi.uni-potsdam.de/intern/studium/materialien/aktuell.html?tx_simplefilebrowser_pi1%5Bpath%5D=%2Fexport%2Fwww4%2FFG_SoftwareArchitekturen%2FSoftwareEngineering1_V%2FHandouts&tx_simplefilebrowser_pi1%5Bfile%5D=80a61cb63b6176e71873d62e4e3a2d37)
         * @hp0, @Birne94, @bahnfahren, @tobiasmaltenberger und @busfahren: Sammlung von Hintergrundwissen bezüglich der Implementierung einer [_Read-Eval-Print-Loop_ **(REPL)**](http://en.wikipedia.org/wiki/Read–eval–print_loop)
 * Informeller Abschnitt
-    * [Vorläufige Architektur](http://i.imgur.com/yIPgFyn.jpg)
+    * /
