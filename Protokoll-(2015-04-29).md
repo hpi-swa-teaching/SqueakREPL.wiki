@@ -3,8 +3,8 @@
 * Datum: 29.04.2015
 * Anfang: 15:15 Uhr
 * Ende: 16:45 Uhr
-* Anwesende: Armin, Daniel, Lennard, Tobias, Willi
-* Abwesende: /
+* Anwesende: Daniel, Lennard, Tobias, Willi
+* Abwesende: Armin
 * Protokollführer: Willi
 * Gesprächsführer: Tobias
 
