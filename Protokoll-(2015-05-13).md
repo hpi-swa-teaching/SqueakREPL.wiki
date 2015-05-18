@@ -14,7 +14,7 @@
 * Kritik von Seiten des Kunden
     * Äußerung der völligen Zufriedenheit über die einzelnen lauffähigen Module zum Starten der Anwendung, zur Überprüfung der Ausdrücke sowie zur Auswertung derselbigen
 * Fragen von Seiten des Kunden
-    * Wann wird die erste Version der _Read-Eval-Print-Loop_ **(REPL)** veröffentlicht?
+    * Wann wird die erste Version der _Read-Eval-Print-Loop_ veröffentlicht?
         * Im Zuge des nächsten Kundengesprächs (20.05.2015)
 * Wünsche von Seiten des Kunden
     * /
@@ -23,9 +23,9 @@
 
 ## Gruppengespräch
 * Formeller Abschnitt
-    * Auflistung der Funktionen, welche die erste Version der _Read-Eval-Print-Loop_ **(REPL)** beinhaltet
+    * Auflistung der Funktionen, welche die erste Version der _Read-Eval-Print-Loop_ beinhaltet
         * [Anliegen, die der erste Meilenstein umfasst](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/milestones/REPL%20Version%201.0)
-    * Auflistung der Funktionen, welche die zweite Version der _Read-Eval-Print-Loop_ **(REPL)** beinhaltet
+    * Auflistung der Funktionen, welche die zweite Version der _Read-Eval-Print-Loop_ beinhaltet
         * [Anliegen, die der zweite Meilenstein umfasst](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/milestones/REPL%20Version%202.0)
     * Zuweisung zu den einzelnen Anliegen der besagten Meilensteine geschieht in Eigenverantwortlichkeit aller Beteiligten
     * Reflexion über die bisherige Arbeit
