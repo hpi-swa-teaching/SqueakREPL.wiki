@@ -17,7 +17,7 @@
     * Finden die Gespräche mit dem Kunden wöchentlich oder zweiwöchentlich statt?
         * Wöchentlich
 * Wünsche von Seiten des Kunden
-    * Entwicklung einer [_Read-Eval-Print-Loop_ **(REPL)**](http://en.wikipedia.org/wiki/Read–eval–print_loop)
+    * Entwicklung einer [_Read-Eval-Print-Loop_](http://en.wikipedia.org/wiki/Read–eval–print_loop)
     * Erhaltung des Zustands von Objekten
     * Deklarierung von Klassen sowie Methoden
     * Ausführung von fertigen Skripten
@@ -25,7 +25,7 @@
     * Vervollständigung der Eingaben
     * Nutzung der als [_curses_](http://de.wikipedia.org/wiki/Curses) bezeichneten Programmbibliothek
 * Fragen von Seiten der Gruppe
-    * Ist die Anwendung der dem _Extreme Programming_ entstammenden, _small releases_ genannten Praktik verpflichtend?
+    * Ist die Anwendung der dem _Extreme Programming_ entstammenden, _Small Releases_ genannten Praktik verpflichtend?
         * Nein, doch der Einsatz derselbigen bietet sich an, da wir dem Kunden so in regelmäßigen Zeitabständen einen lauffähigen Zwischenstand der Anwendung zeigen können
 
 ## Gruppengespräch
