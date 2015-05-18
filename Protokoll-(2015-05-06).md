@@ -15,7 +15,7 @@
     * /
 * Fragen von Seiten des Kunden
     * Wie sieht die weitere Vorgehensweise aus?
-        * Im Zuge des nächsten Kundengesprächs werden wir bereits einzelne lauffähige Module der _Read-Eval-Print-Loop_ **(REPL)** vorstellen
+        * Im Zuge des nächsten Kundengesprächs werden wir bereits einzelne lauffähige Module der _Read-Eval-Print-Loop_ vorstellen
 * Wünsche von Seiten des Kunden
     * Sicherstellung der Unabhängigkeit vom Betriebssystem in späteren Versionen der Anwendung
 * Fragen von Seiten der Gruppe
