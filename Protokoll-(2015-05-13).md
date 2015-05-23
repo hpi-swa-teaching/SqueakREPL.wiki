@@ -24,9 +24,9 @@
 ## Gruppengespräch
 * Formeller Abschnitt
     * Auflistung der Funktionen, welche die erste Version der _Read-Eval-Print-Loop_ beinhaltet
-        * [Anliegen, die der erste Meilenstein umfasst](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/milestones/REPL%20Version%201.0)
+        * [Anliegen, die der erste Meilenstein umfasst](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/issues?q=milestone%3A%22REPL%3A+Version+1.0%22)
     * Auflistung der Funktionen, welche die zweite Version der _Read-Eval-Print-Loop_ beinhaltet
-        * [Anliegen, die der zweite Meilenstein umfasst](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/milestones/REPL%20Version%202.0)
+        * [Anliegen, die der zweite Meilenstein umfasst](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/milestones/REPL:%20Version%202.0)
     * Zuweisung zu den einzelnen Anliegen der besagten Meilensteine geschieht in Eigenverantwortlichkeit aller Beteiligten
     * Reflexion über die bisherige Arbeit
         * **Wir** _haben eine großartige Wahl bezüglich des Projekts getroffen_
