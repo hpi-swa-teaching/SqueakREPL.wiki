@@ -26,8 +26,8 @@
 * Formeller Abschnitt
     * Wird [_Slack_](http://en.wikipedia.org/wiki/Slack_(software)) künftig als ergänzendes Mittel zur Kommunikation genutzt?
         * Nein, da sämtliche Informationen, die von dauerhafter Relevanz sind, ohnehin unter Zuhilfenahme von [_GitHub_](http://en.wikipedia.org/wiki/GitHub) verwaltet werden und die Einführung desselbigen zu einer dezentralisierten Organisation der gemeinschaftlichen Entwicklung führen würde
-        * Sämtliche zu berücksichtigenden Klassen werden mittels eines beschreibenden Eintrags innerhalb des Wikis dargestellt
-        * Sämtliche zu erledigenden Aufgaben werden unabhängig von der Angelegenheit des zugehörigen Meilensteins durch eine formlose Angelegenheit dargestellt
-        * Ein Mitglied der Gruppe trägt ausschließlich für die Angelegenheiten, denen es zugewiesen ist oder in welchen es seitens anderer Mitglieder der Gruppe erwähnt wird, eine gemeinschaftliche Verantwortung
+    * Sämtliche zu berücksichtigenden Klassen werden mittels eines beschreibenden Eintrags innerhalb des Wikis dargestellt
+    * Sämtliche zu erledigenden Aufgaben werden unabhängig von der Angelegenheit des zugehörigen Meilensteins durch eine formlose Angelegenheit dargestellt
+    * Ein Mitglied der Gruppe trägt ausschließlich für die Angelegenheiten, denen es zugewiesen ist oder in welchen es seitens anderer Mitglieder der Gruppe erwähnt wird, eine gemeinschaftliche Verantwortung
 * Informeller Abschnitt
     * /
