@@ -1,6 +1,6 @@
 # Shortcuts
 
-[=> Shortcut-Liste](#shortcuts)
+=> [Shortcut-Liste](#shortcut-liste)
 
 ## Allgemeines
 
