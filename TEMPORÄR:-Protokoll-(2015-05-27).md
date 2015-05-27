@@ -24,6 +24,12 @@
 
 ## Gruppengespräch
 * Formeller Abschnitt
-    * ...
+    * Nutzung der REPL über andere Zugangsmittel als die Standarddatenströme (z. B. Sockets)
+    * Alle kleinen Angelegenheiten als _Issues_ erzeugen, denen sich Lennard annehmen kann, sodass er sich integrieren kann
+    * Meilenstein 2.0 umfasst alle SHORTCUTS
+    * Meilenstein 3.0 umfasst die Interaktivität
+    * Was lief gut, was lief schlecht?
+        * (+) Alles wie im ersten Protokoll
+        * (-) Probleme sofort melden, alles was zur Verfügung gestellt werden kann, wird auch eingestellt
 * Informeller Abschnitt
-    * ...
+    * 
