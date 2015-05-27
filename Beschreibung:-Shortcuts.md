@@ -6,14 +6,14 @@
 
 Shortcuts sind überall dort verfügbar, wo Code mittels des ```REPLEvaluator```s ausgeführt werden, sprich mittels der ```evaluate:```-Message oder im REPLWorkspace (aktuell noch testweise).
 
-## Anlegen einer Klasse
+## [Wissenssammlung] Anlegen einer Klasse
 
 ```Object subclass: #NAME ...``` 
 
 (siehe Klassen-Definition im Browser)
 
 
-## Anlegen einer Methode
+## [Wissenssammlung] Anlegen einer Methode
 
 ```smalltalk
 code := 'sq: x
@@ -21,7 +21,7 @@ code := 'sq: x
 SomeRandomClass compile: code.
 ```
 
-## Neuer Shortcut
+## [Wissenssammlung] Neuer Shortcut
 
 Gewünschter Shortcut:
 ```#sq n:2``` oder ```#sq!2```
