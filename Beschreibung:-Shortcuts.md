@@ -8,10 +8,28 @@ Shortcuts sind überall dort verfügbar, wo Code mittels des ```REPLEvaluator```
 
 ## [Wissenssammlung] Anlegen einer Klasse
 
-```Object subclass: #NAME ...``` 
+```smalltalk
+Object
+	subclass: #MyTestClass
+	instanceVariableNames: ''
+	classVariableNames:  ''
+	poolDictionaries: ''  
+	category: 'tests'.
+``` 
 
-(siehe Klassen-Definition im Browser)
+## [Wissenssammlung] Veränderung einer Klasse/Methode
 
+Zum Verändern muss einfach noch einmal der Anlege-Code mit der veränderten Definition angelegt werden.
+
+Klasseninformationen abfragen:
+```smalltalk
+MyTestClass superclass
+MyTestClass allInstVarNames
+MyTestClass allClassVarNames
+MyTestClass category
+```
+
+Diese können dann beim Ändern mit übergeben bzw. verlängert werden.
 
 ## [Wissenssammlung] Anlegen einer Methode
 
