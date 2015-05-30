@@ -1,6 +1,6 @@
 # Command Line Interface
 
-Das Command Line Interface (CLI) übersetzt (cross-platform) zwischen der Squeak-VM und den [Standard-Datenströmen](http://de.wikipedia.org/wiki/Standard-Datenstr%C3%B6me).
+Das `REPLInterface` übersetzt (cross-platform) zwischen der Squeak-VM und den [Standard-Datenströmen](http://de.wikipedia.org/wiki/Standard-Datenstr%C3%B6me).
 
 ## Infos / Referenzen
 
