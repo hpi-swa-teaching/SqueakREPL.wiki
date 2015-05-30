@@ -12,7 +12,7 @@
 
 ## Kundengespräch
 * Kritik von Seiten des Kunden
-    * Äußerung des völligen Verständnisses über die zeitliche Verzögerung bezüglich der Implementierung sämtlicher Funktionen von Seiten der zweiten Veröffentlichung
+    * Äußerung des völligen Verständnisses über die zeitliche Verzögerung bezüglich der Implementierung sämtlicher Funktionen von Seiten des [zweiten Meilensteins](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/milestones/REPL:%20Version%202.0)
 * Fragen von Seiten des Kunden
     * /
 * Wünsche von Seiten des Kunden
@@ -25,9 +25,9 @@
 ## Gruppengespräch
 * Formeller Abschnitt
     * Erledigung der Funktionen, welche die zweite Version der _Read-Eval-Print-Loop_ beinhaltet
-        * Anliegen, die der zweite Meilenstein umfasst
+        * [Anliegen, die der zweite Meilenstein umfasst](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/milestones/REPL:%20Version%202.0)
     * Erledigung der Funktionen, welche die dritte Version der _Read-Eval-Print-Loop_ beinhaltet
-        * Anliegen, die der dritte Meilenstein umfasst
+        * [Anliegen, die der dritte Meilenstein umfasst](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/milestones/REPL:%20Version%203.0)
     * Reflexion über die bisherige Arbeit
         * **Wir** _haben nachhaltig an der Integration diverser Module gearbeitet_
         * **Wir** _haben uns produktiv auf Vertrauensbasis organisiert_
