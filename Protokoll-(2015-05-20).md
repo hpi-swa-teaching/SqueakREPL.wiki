@@ -14,7 +14,7 @@
 * Kritik von Seiten des Kunden
     * Äußerung der völligen Zufriedenheit über den Umfang der Funktionen von Seiten der [ersten Veröffentlichung](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/releases/tag/v1.0)
 * Fragen von Seiten des Kunden
-    * Wird die Erweiterung der Syntax von Seiten der als [Smalltalk bezeichneten Programmiersprache](http://de.wikipedia.org/wiki/Smalltalk_(Programmiersprache)) mit Hilfe eines [Präprozessors](http://de.wikipedia.org/wiki/Präprozessor) realisiert?
+    * Wird die Erweiterung der Syntax von Seiten der als [_Smalltalk_](http://de.wikipedia.org/wiki/Smalltalk_(Programmiersprache)) bezeichneten Programmiersprache mit Hilfe eines [Präprozessors](http://de.wikipedia.org/wiki/Präprozessor) realisiert?
         * Nein, da keine Vorbereitung der seitens des Anwenders eingegeben Ausdrücke erforderlich ist
 * Wünsche von Seiten des Kunden
     * Ausführung fertiger Skripte (Priorität: 3)
