@@ -26,6 +26,6 @@
     * In welchem Umfang soll eine Ausrichtung an der Methode des _Extreme Programming_ stattfinden?
         * Konsequente Ausrichtung an den [Werten](http://de.wikipedia.org/wiki/Extreme_Programming#Werte), den [Prinzipien](http://de.wikipedia.org/wiki/Extreme_Programming#Prinzipien) sowie den [Praktiken](http://de.wikipedia.org/wiki/Extreme_Programming#Praktiken) derselbigen
     * Aufgaben, die bis zum nächsten Gruppengespräch zu erledigen sind
-        * @hp0, @Birne94, @bahnfahren, @tobiasmaltenberger und @busfahren: Vertiefung der Inhalte des Artikels über das [Extreme Programming](http://de.wikipedia.org/wiki/Extreme_Programming)
+        * @hp0, @Birne94, @bahnfahren, @tobiasmaltenberger und @busfahren: Vertiefung der Inhalte des Artikels über das [_Extreme Programming_](http://de.wikipedia.org/wiki/Extreme_Programming)
 * Informeller Abschnitt
     * [Vorläufige Architektur](http://i.imgur.com/yIPgFyn.jpg)
