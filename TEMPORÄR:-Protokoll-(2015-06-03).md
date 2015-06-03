@@ -23,6 +23,15 @@
 
 ## Gruppengespräch
 * Formeller Abschnitt
-    * ...
+    * Zweiter Meilenstein ist abgeschlossen
+    * Dritter Meilenstein
+        * [Zugriff über das Netzwerk (TELNET)](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/issues/49): Armin, Willi
+        * [Autocompletion (kontextabhängig)](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/issues/39): Daniel
+        * [Autocompletion (historisch)](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/issues/38): Daniel
+    * Vierter Meilenstein
+        * Ausführung fertiger Skripte (Priorität: 3): Lennard, Tobias
+        * Erkennung des syntaktischen Zuckers im Zuge der Definition von Klassen und Methoden: Lennard, Tobias
+    * Verbesserungen, Fehler, Restrukturierung: Tobias
+    * Termine für Coding-Session werden individuell ausgemacht
 * Informeller Abschnitt
-    * ...
+    * /
