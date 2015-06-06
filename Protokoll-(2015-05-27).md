@@ -17,7 +17,7 @@
     * /
 * Wünsche von Seiten des Kunden
     * Verwendung der _Read-Eval-Print-Loop_ über unterschiedliche Mittel des Zugangs
-    * Erkennung des syntaktischen Zuckers im Zuge der Definition von Klassen und Methoden
+    * Erkennung des syntaktischen Zuckers im Zuge der Definition von Methoden
     * Beseitigung der syntaktischen Fehler in ungültigen Ausdrücken
 * Fragen von Seiten der Gruppe
     * /
