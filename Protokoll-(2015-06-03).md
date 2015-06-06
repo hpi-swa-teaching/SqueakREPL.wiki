@@ -17,7 +17,7 @@
         * Obgleich sich die als `REPLInterface` bezeichnete Schnittstelle im Zuge der Auslieferung lediglich auf das besagte Netzwerkprotokoll beschränkt, kann dieselbige nach kleinen Änderungen weitere Netzwerkprotokolle verarbeiten
 * Wünsche von Seiten des Kunden
     * Ausführung fertiger Skripte innerhalb der _Read-Eval-Print-Loop_
-    * Erkennung syntaktischen Zuckers im Zuge der Definition von Klassen und Methoden
+    * Erkennung syntaktischen Zuckers im Zuge der Definition Methoden
 * Fragen von Seiten der Gruppe
     * /
 
