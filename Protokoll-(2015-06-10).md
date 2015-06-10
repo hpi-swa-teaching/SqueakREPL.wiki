@@ -20,10 +20,7 @@
 
 ## Gruppengespräch
 * Formeller Abschnitt
-    * Erledigung der Funktionen, welche die dritte Version der _Read-Eval-Print-Loop_ beinhaltet
-        * [Anliegen, die der dritte Meilenstein umfasst](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/milestones/REPL:%20Version%203.0)
-    * Erledigung der Funktionen, welche die vierte Version der _Read-Eval-Print-Loop_ beinhaltet
-        * [Anliegen, die der vierte Meilenstein umfasst](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/milestones/REPL:%20Version%204.0)
-    * Beseitigung diverser Fehler innerhalb der _Read-Eval-Print-Loop_
+    * 
+    * 
 * Informeller Abschnitt
     * /
