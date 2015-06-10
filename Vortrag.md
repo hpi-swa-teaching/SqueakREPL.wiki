@@ -79,10 +79,16 @@
 
 # Projektverlauf
 
-- 
+- Zeitstrahl
+- Debugging
+- Shell
+- wöchentliches Kundengespräch + formelle Sitzung
+- individuelle zahlreiche Coding-Sessions nach XP Praktiken
 
  Skizziert uns den zeitlichen Verlauf des Projektes mit Hilfe eines
  Zeitstrahls. Wann wurden welche User Stories umgesetzt? Was wird als nächstes
  entwickelt? Wie integrierte sich das Projekt ins Studium?
 
 # zusammenfassende Bewertung des Projekts
+
+1.0
