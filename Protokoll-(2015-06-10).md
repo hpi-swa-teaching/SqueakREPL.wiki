@@ -12,11 +12,9 @@
 
 ## Kundengespräch
 * Kritik von Seiten des Kunden
-    * Äußerung der völligen Zufriedenheit über den Umfang der Funktionen von Seiten des [dritten Meilensteins](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/milestones/REPL:%20Version%203.0)
-    * Ist der Zugriff über das Netzwerk ausschließlich mittels des [_Telnet_](http://de.wikipedia.org/wiki/Telnet) genannten Netzwerkprotokolls möglich?
-        * Obgleich sich die als `REPLInterface` bezeichnete Schnittstelle im Zuge der Auslieferung lediglich auf das besagte Netzwerkprotokoll beschränkt, kann dieselbige nach kleinen Änderungen weitere Netzwerkprotokolle verarbeiten
+    * Relativ froh über derzeitigen Stand
 * Wünsche von Seiten des Kunden
-    *Debugging _oder_ Shell Funktionalität, mit Präferenz auf Debugging 
+    * Debugging _oder_ Shell Funktionalität, mit Präferenz auf Debugging 
 * Fragen von Seiten der Gruppe
     * Frage nach nichtfunktionalen Anforderungen
 
