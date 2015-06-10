@@ -26,6 +26,11 @@
          * Weitere Version mit wenigen neuen features:
              * Debugging
              * Shell
-    * 
+             * Methodenbeschreibung in Vorschlägen
+         * Versionen 3 & 4 werden veröffentlicht
+    * Welche Schritte sind zu erledigen bis zum Vortrag
+         * Refactoring, Bugfixes (Autocompletion etc)
+         * Headless starten können
+         * Ausführbare Datei
 * Informeller Abschnitt
     * /
