@@ -92,3 +92,11 @@
 # zusammenfassende Bewertung des Projekts
 
 1.0
+
+# Vortrag
+
+- Folienmaster aus SWA
+- Einleitung (Demo-Block)
+  - Erzähler => "Ich möchte diese ganzen coolen Features"
+  - werden nacheinander eingeblendet
+- 
