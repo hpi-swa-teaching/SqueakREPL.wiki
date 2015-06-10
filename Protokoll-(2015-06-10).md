@@ -17,10 +17,13 @@
     * Debugging _oder_ Shell Funktionalität, mit Präferenz auf Debugging 
 * Fragen von Seiten der Gruppe
     * Frage nach nichtfunktionalen Anforderungen
+        * Kunde will dass es die selben Möglichkeiten in der REPL gibt wie im UI.
+        * Plattformunabhängigkeit
 
 ## Gruppengespräch
 * Formeller Abschnitt
-    * 
+    * Folgendes muss bis nächste Woche stehen:
+         * 
     * 
 * Informeller Abschnitt
     * /
