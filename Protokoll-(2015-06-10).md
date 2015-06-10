@@ -23,7 +23,9 @@
 ## Gruppengespräch
 * Formeller Abschnitt
     * Folgendes muss bis nächste Woche stehen:
-         * 
+         * Weitere Version mit wenigen neuen features:
+             * Debugging
+             * Shell
     * 
 * Informeller Abschnitt
     * /
