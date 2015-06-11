@@ -99,4 +99,4 @@
 - Einleitung (Demo-Block)
   - Erzähler => "Ich möchte diese ganzen coolen Features"
   - werden nacheinander eingeblendet
-- 
+- Inhalte in Englisch, Sprache auf Deutsch
