@@ -34,7 +34,7 @@
 -> Reflektion der letzten Gruppenarbeit
 - Wertedefinition
 - Werteprinzipien und Praktiken (gemäß XP)
-- Kram gut mit Kunden vereinbar
+- Features gut mit Kunden vereinbar
 - Probleme: Buffering/Betriebsystem IO/Kompatibilität/Parsen/Kompilieren
 - wenig Code == elegante Lösung
 - Small Releases
@@ -53,19 +53,17 @@
 
 # Konsequenzen der vorgenommenen Anpassungen (im System und im Prozess)
 
-- NEIN
 - Viel Zeit für Verstehen und Erforschung der eigenen Virtuellen Maschinenwelten
 - Implementieren dann schnell => einfache Lösung, aber hoher "Forschungs"-Aufwand
 - Diskutieren
   - über Architektur/Modularer Aufbau
   - über verwendete Komponenten
   - über Schnittstellen
-  - HANA/Python-Schnittstelle (Bottleneck TELNET)
   - Debugging des Squeak-Images
   - Telnet RFC
 - Austausch/Festhalten per GitHub-Wiki + Protokolle
-- Squeak suckt => schwer zu debuggen/verstehen
-  - schlechte Dokumentation(insbes. Primitiven/Compiler-Stuff)
+- Squeak teilweise schwer zu debuggen/verstehen
+  - mäßige Dokumentation(insbes. Primitiven/Compiler-Stuff)
 - Werkzeuge
   - ```self halt.``` => Debugging
   - offene Aussprache + Reflektion
@@ -91,11 +89,8 @@
 
 # zusammenfassende Bewertung des Projekts
 
-1.0
-
 # Vortrag
 
-- Folienmaster aus SWA
 - Einleitung (Demo-Block)
   - Erzähler => "Ich möchte diese ganzen coolen Features"
   - werden nacheinander eingeblendet
