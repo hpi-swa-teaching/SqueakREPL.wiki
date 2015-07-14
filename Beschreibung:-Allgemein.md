@@ -9,6 +9,7 @@
     Installer ss project: 'Logging'; install: 'ProcessSpecific'; install: 'Logging'; install: 'SimpleLog'.
     SLLog useGlobalLog: true.
     SLLog useTranscript: true.
+    ToolSet default: CommandLineToolSet
     ```
 
 4. Eingeben der folgenden Befehle auf der Kommandozeile
