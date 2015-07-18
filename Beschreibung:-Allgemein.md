@@ -18,9 +18,3 @@
     /Applications/SWT2015.app/Contents/MacOS/Squeak -headless /Applications/SWT2015.app/Contents/Resources/SWT2015.image -repl
     telnet 127.0.0.1 8080
     ```
-    
-5. Verwendung der 'repl'-Executable
-
-    1. In der _repl_-Datei Variablen _image_path_ und _squeak-path_ setzen. <br>
-    2. _repl_-Datei Ausführungs-Rechte geben mit `chmod +x repl`
-    3. `./repl 9000` erstellt Verbindung über Port 9000 (Default ist 8080).
