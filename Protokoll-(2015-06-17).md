@@ -5,7 +5,7 @@
 * Ende: 16:45 Uhr
 * Anwesende: Armin, Daniel, Tobias, Willi
 * Abwesende: Lennard
-* Protokollführer: Tobias
+* Protokollführer: Daniel
 * Gesprächsführer: Tobias
 
 # Inhaltliche Punkte
