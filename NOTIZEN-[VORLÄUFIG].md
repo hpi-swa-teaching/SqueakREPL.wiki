@@ -135,3 +135,4 @@ Jeder schreibt Tests für die eigenen Quelltexte.
 Unterstützung kann jederzeit angefordert werden!
 
 Refactoring
+Kleinigkeiten von Robin, lokale Variablen, Debugging über shorcuts,
