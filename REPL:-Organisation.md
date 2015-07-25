@@ -17,7 +17,7 @@
     * [Macher](http://de.wikipedia.org/wiki/Teamrolle#Shaper:_der_Macher)
 
 # Ziele
-* Erzielen einer **herausragenden Zensur**
+* Erzielen eines **herausragenden Ergebnisses**
 * Realisieren einer **abgeschlossenen Anwendung**
 * Schaffen einer **harmonischen Atmosphäre**
 
