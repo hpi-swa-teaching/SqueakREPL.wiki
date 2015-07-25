@@ -97,3 +97,17 @@ Bei Shortcuts mit einem Parameter wird automatisch die Kurzschreibweise (```!```
 ## Shortcut-Liste
 
 * _TODO_
+
+
+
+# Verantwortlichkeiten
+* ...
+
+# Entscheidungen
+* ...
+
+# Anwendungen
+* ...
+```squeak
+...
+```
