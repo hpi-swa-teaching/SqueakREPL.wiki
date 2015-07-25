@@ -127,3 +127,11 @@ ToolSet default: CommandLineToolSet.
 /Applications/SWT2015.app/Contents/MacOS/Squeak -headless /Applications/SWT2015.app/Contents/Resources/SWT2015.image -repl
 telnet 127.0.0.1 8080
 ```
+
+
+Tests nach grobkörnigem Refaktorisieren.
+Tests pro Mini-Feature.
+Jeder schreibt Tests für die eigenen Quelltexte.
+Unterstützung kann jederzeit angefordert werden!
+
+Refactoring
