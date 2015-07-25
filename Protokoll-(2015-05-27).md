@@ -12,7 +12,7 @@
 
 ## Kundengespräch
 * Kritik von Seiten des Kunden
-    * Äußerung des völligen Verständnisses über die zeitliche Verzögerung bezüglich der Implementierung sämtlicher Funktionen von Seiten des [zweiten Meilensteins](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/milestones/REPL:%20Version%202.0)
+    * Äußerung des völligen Verständnisses über die zeitliche Verzögerung bezüglich der Implementierung aller Funktionen von Seiten des [zweiten Meilensteins](https://github.com/HPI-SWA-Teaching/SWT15-Project-13/milestones/REPL:%20Version%202.0)
 * Fragen von Seiten des Kunden
     * /
 * Wünsche von Seiten des Kunden
